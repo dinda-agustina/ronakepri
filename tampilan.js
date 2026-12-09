@@ -1,3 +1,7 @@
+
+#ini hanya gamabaran saja, masih menunggu dari html dan cssnya
+
+
 'use strict';
 
 const destinations = [
