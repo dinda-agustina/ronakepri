@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Destinasi - Rona Kepri</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Rona Kepri</a>
+            <a href="index.html" class="btn btn-outline-light btn-sm rounded-pill px-3">&larr; Kembali</a>
+        </div>
+    </header>
+
+    <!-- INFORMASI DETAIL DESTINASI -->
+    <section class="py-5">
+        <div class="container">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white mb-5">
+                <div class="bg-secondary" style="height: 360px;">
+                    <img id="detail-gambar" src="assets/img/pulau-abang.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Destinasi">
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <span id="detail-kategori" class="badge bg-info text-dark rounded-pill px-3 py-2 mb-2">Wisata Bahari</span>
+                    <h1 id="detail-nama" class="fw-bold mb-3">Pulau Abang</h1>
+                    <p id="detail-deskripsi" class="text-muted mb-4">
+                        Destinasi wisata bahari unggulan di gugusan pulau selatan Kota Batam yang terkenal dengan kejernihan air laut dan kelestarian ekosistem terumbu karangnya.
+                    </p>
+
+                    <div class="row g-3 border-top pt-3">
+                        <div class="col-md-4">
+                            <small class="text-muted d-block">Tiket / Tarif</small>
+                            <strong id="detail-harga">Rp300.000 – Rp450.000 / orang</strong>
+                        </div>
+                        <div class="col-md-4">
+                            <small class="text-muted d-block">Fasilitas</small>
+                            <strong id="detail-fasilitas">Dermaga singgah, kamar bilas, warung makan, alat selam</strong>
+                        </div>
+                        <div class="col-md-4">
+                            <small class="text-muted d-block">Akses Lokasi</small>
+                            <strong id="detail-akses">1,5 jam ke Jembatan 6 Barelang + 25–30 menit pompong</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BAGIAN LOKASI & GOOGLE MAPS -->
+            <div id="lokasi-destinasi">
+                <small class="text-uppercase fw-bold text-info d-block mb-1">LOKASI</small>
+                <h2 class="fw-bold mb-2">Temukan lokasinya</h2>
+                <p id="detail-alamat" class="text-muted mb-4">
+                    Kelurahan Pulau Abang, Kecamatan Galang, Kota Batam, Kepulauan Riau
+                </p>
+
+                <!-- Peta Embed -->
+                <div class="ratio ratio-21x9 rounded-4 overflow-hidden shadow-sm mb-4" style="min-height: 320px;">
+                    <iframe 
+                        id="detail-map-iframe"
+                        src="https://maps.google.com/maps?q=Pulau%20Abang%20Galang%20Batam%20Kepulauan%20Riau&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <!-- Tombol Buka Aplikasi Google Maps -->
+                <a id="detail-gmaps-link" 
+                   href="https://www.google.com/maps/search/?api=1&query=Pulau+Abang+Galang+Batam+Kepulauan+Riau" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="btn btn-outline-secondary rounded-pill px-4 py-2 fw-semibold bg-white">
+                    Buka di Google Maps &#8599;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <small>&copy; 2026 Kelompok 7 - Rona Kepri</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Skrip Pembaca Parameter ?id=... -->
+    <script>
+        const dataDestinasi = {
+            "pulau-abang": {
+                kategori: "Wisata Bahari",
+                nama: "Pulau Abang",
+                gambar: "assets/img/pulau-abang.jpg",
+                deskripsi: "Destinasi wisata bahari unggulan di gugusan pulau selatan Kota Batam yang terkenal dengan kejernihan air laut, terumbu karang warna-warni (termasuk blue coral), serta beragam ikan hias seperti ikan badut.",
+                harga: "Rp300.000 – Rp450.000 / orang (Paket snorkeling 1 hari)",
+                fasilitas: "Dermaga singgah, kamar bilas, warung makan warga, penyewaan alat selam",
+                akses: "1,5 jam darat ke Pelabuhan Jembatan 6 Barelang + 25–30 menit perahu pompong",
+                alamat: "Kelurahan Pulau Abang, Kecamatan Galang, Kota Batam, Kepulauan Riau",
+                mapQuery: "Pulau Abang Galang Batam Kepulauan Riau"
+            },
+            "tanjung-siambang": {
+                kategori: "Wisata Bahari",
+                nama: "Pantai Tanjung Siambang",
+                gambar: "assets/img/tanjung-siambang.jpg",
+                deskripsi: "Pantai berpasir putih dengan kontur garis pantai yang landai dan ombak yang tenang di sisi selatan Pulau Dompak, dilengkapi deretan pondok atau gazebo kayu di atas perairan laut dangkal.",
+                harga: "Gratis (Parkir motor Rp2.000, mobil Rp5.000)",
+                fasilitas: "Pondok kayu, warung hidangan laut & kelapa muda, musala, toilet umum",
+                akses: "20–25 menit berkendara dari pusat Kota Tanjungpinang via Jembatan Dompak",
+                alamat: "Pulau Dompak, Kelurahan Dompak, Kecamatan Bukit Bestari, Kota Tanjungpinang, Kepulauan Riau",
+                mapQuery: "Pantai Tanjung Siambang Dompak Tanjungpinang Kepulauan Riau"
+            },
+            "telaga-biru": {
+                kategori: "Alam Maritim",
+                nama: "Gurun Pasir Busung & Telaga Biru",
+                gambar: "assets/img/telaga-biru.jpg",
+                deskripsi: "Kawasan wisata alam unik dari bekas area penambangan bauksit yang membentuk gundukan pasir putih kecokelatan menyerupai gurun pasir, berpadu kontras dengan danau berair jernih biru kehijauan.",
+                harga: "Rp5.000 – Rp10.000 / orang (Parkir Rp2.000–Rp5.000)",
+                fasilitas: "Area parkir luas, warung minuman & kuliner lokal, titik foto tematik, toilet umum",
+                akses: "45 menit berkendara dari Tanjungpinang via jalan lintas barat atau 20 menit dari Tanjung Uban",
+                alamat: "Jl. Raya Busung, Desa Busung, Kecamatan Seri Kuala Lobam, Kabupaten Bintan, Kepulauan Riau 29152",
+                mapQuery: "Gurun Pasir Busung Telaga Biru Bintan Kepulauan Riau"
+            }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get("id") || "pulau-abang";
+        const item = dataDestinasi[id];
+
+        if (item) {
+            document.title = `${item.nama} - Rona Kepri`;
+            document.getElementById("detail-kategori").textContent = item.kategori;
+            document.getElementById("detail-nama").textContent = item.nama;
+            document.getElementById("detail-gambar").src = item.gambar;
+            document.getElementById("detail-gambar").alt = item.nama;
+            document.getElementById("detail-deskripsi").textContent = item.deskripsi;
+            document.getElementById("detail-harga").textContent = item.harga;
+            document.getElementById("detail-fasilitas").textContent = item.fasilitas;
+            document.getElementById("detail-akses").textContent = item.akses;
+            document.getElementById("detail-alamat").textContent = item.alamat;
+
+            const encodedQuery = encodeURIComponent(item.mapQuery);
+            document.getElementById("detail-map-iframe").src = `https://maps.google.com/maps?q=${encodedQuery}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+            document.getElementById("detail-gmaps-link").href = `https://www.google.com/maps/search/?api=1&query=${encodedQuery}`;
+        }
+    </script>
+</body>
+</html>
