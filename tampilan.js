@@ -1,6 +1,4 @@
-
-#ini hanya gamabaran saja, masih menunggu dari html dan cssnya
-
+#INI HANYA GAMBARAN SAJA, MASIH MENUNGGU UPDATE DARI HTML DAN CSSNYA. TERIMAKASIH HEHEHE
 
 'use strict';
 
