@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Resort - RonaKepri</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="site-header" class="navbar navbar-expand-lg sticky-top rk-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                <span>RonaKepri</span>
+            </a>
+            <button id="nav-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="nav-menu" class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="resort.html">Resort</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+                </ul>
+                <a href="destinasi.html" class="btn rk-btn-nav rounded-pill px-4 mt-3 mt-lg-0">Jelajahi wisata</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5 rk-page-detail-resort">
+        <div class="container">
+            <nav aria-label="breadcrumb" class="mb-4">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                    <li class="breadcrumb-item"><a href="resort.html">Resort</a></li>
+                    <li id="resort-breadcrumb" class="breadcrumb-item active" aria-current="page">Nirwana Resort Hotel</li>
+                </ol>
+            </nav>
+
+            <!-- FOTO UTAMA & HEADING -->
+            <div class="rk-detail-hero-media rounded-4 overflow-hidden mb-4">
+                <img id="resort-gambar" src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto utama resort">
+            </div>
+
+            <div class="mb-5">
+                <p class="small text-uppercase fw-bold text-muted mb-2">
+                    RESORT &middot; <span id="resort-wilayah-label">BINTAN</span>
+                </p>
+                <h1 id="resort-nama" class="fw-bold mb-2">Nirwana Resort Hotel</h1>
+                <p id="resort-alamat" class="text-muted mb-0">Kawasan Lagoi, Kabupaten Bintan, Kepulauan Riau</p>
+            </div>
+
+            <!-- KONTEN 2 KOLOM -->
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-8">
+                    <section class="mb-5">
+                        <h2 class="h4 fw-bold mb-3">Tentang Resort</h2>
+                        <p id="resort-deskripsi" class="text-muted mb-0">
+                            Nirwana Resort Hotel merupakan salah satu pilihan akomodasi di kawasan Lagoi, Bintan. Halaman ini menyajikan informasi pengenalan resort. Untuk tipe kamar, fasilitas yang tersedia, tarif, dan kebijakan terbaru, pengunjung perlu memeriksa kanal resmi pengelola.
+                        </p>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="h4 fw-bold mb-3">Galeri Foto Resort</h2>
+                        <div id="resort-gallery" class="row row-cols-1 row-cols-sm-3 g-3">
+                            <div class="col">
+                                <div class="rk-thumb-media rounded-3 overflow-hidden">
+                                    <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto 01 - eksterior">
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="rk-thumb-media rounded-3 overflow-hidden">
+                                    <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto 02 - area resort">
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="rk-thumb-media rounded-3 overflow-hidden">
+                                    <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto 03 - suasana pesisir">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="h4 fw-bold mb-3">Fasilitas</h2>
+                        <ul id="resort-fasilitas" class="text-muted ps-3 mb-0">
+                            <li>Akomodasi</li>
+                            <li>Fasilitas rekreasi</li>
+                            <li>Layanan makan sesuai ketersediaan</li>
+                        </ul>
+                    </section>
+
+                    <section class="mb-4">
+                        <h2 class="h4 fw-bold mb-2">Lokasi dan Peta</h2>
+                        <p id="resort-alamat-peta" class="text-muted mb-3">Kawasan Lagoi, Kabupaten Bintan, Kepulauan Riau</p>
+                        <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm mb-4 rk-map-wrap">
+                            <iframe
+                                id="resort-maps-embed"
+                                src="https://maps.google.com/maps?q=Nirwana%20Resort%20Hotel%20Lagoi%20Bintan&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                                allowfullscreen=""
+                                loading="lazy"
+                                title="Peta lokasi resort">
+                            </iframe>
+                        </div>
+                        <a href="resort.html" class="text-decoration-none fw-semibold small rk-back-link">
+                            &larr; Kembali ke Daftar Resort
+                        </a>
+                    </section>
+                </div>
+
+                <!-- Sidebar Informasi Tarif -->
+                <aside class="col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 bg-white rk-sidebar-card">
+                        <span class="rk-eyebrow d-inline-block mb-1">INFORMASI TARIF</span>
+                        <h2 class="h5 fw-bold mb-3">Tarif resort</h2>
+                        <p id="resort-tarif" class="small text-muted mb-4">
+                            Periksa tarif terbaru pada pengelola. Tarif dan fasilitas dapat berubah berdasarkan tanggal, tipe kamar, dan kebijakan pengelola.
+                        </p>
+                        <a id="resort-maps-link"
+                           href="https://www.google.com/maps/search/?api=1&query=Nirwana+Resort+Hotel+Lagoi+Bintan"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline-secondary w-100 rounded-pill fw-semibold">
+                            Buka Google Maps
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="rk-footer py-5">
+        <div class="container">
+            <div class="row align-items-center g-4 pb-4 border-bottom rk-footer-divider">
+                <div class="col-lg-6">
+                    <a class="d-inline-flex align-items-center gap-2 fw-bold text-decoration-none rk-footer-brand mb-2" href="index.html">
+                        <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                        <span>RonaKepri</span>
+                    </a>
+                    <p class="small mb-0 rk-footer-text">Jelajahi keindahan laut dan potensi wisata maritim Kepulauan Riau.</p>
+                </div>
+                <div class="col-lg-6">
+                    <ul class="nav justify-content-lg-end gap-3">
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="destinasi.html">Destinasi</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="resort.html">Resort</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="galeri.html">Galeri</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="tentang.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small rk-footer-meta">
+                <span>&copy; 2026 RonaKepri</span>
+                <span>Informasi wisata Kepulauan Riau</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="tampilan.js"></script>
+</body>
+</html>

@@ -9,239 +9,677 @@
     <!-- File CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-light">
+<body>
 
     <!-- NAVBAR -->
-    <header id="site-header" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <header id="site-header" class="navbar navbar-expand-lg sticky-top rk-navbar">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#beranda" data-scroll>Rona Kepri</a>
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                <span>RonaKepri</span>
+            </a>
             <button id="nav-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div id="nav-menu" class="collapse navbar-collapse">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="#beranda" data-scroll>Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#destinasi" data-scroll>Destinasi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#galeri" data-scroll>Galeri</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#tentang" data-scroll>Tentang Kami</a></li>
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resort.html">Resort</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
                 </ul>
+                <a href="destinasi.html" class="btn rk-btn-nav rounded-pill px-4 mt-3 mt-lg-0">Jelajahi wisata</a>
             </div>
         </div>
     </header>
 
-    <!-- HERO / BERANDA -->
-    <section id="beranda" class="py-5 bg-white border-bottom text-center">
-        <div class="container py-4">
-            <h1 class="display-5 fw-bold mb-3">Jelajahi Keindahan Laut Kepulauan Riau</h1>
-            <p class="lead text-muted col-lg-8 mx-auto mb-4">
-                Temukan informasi lengkap wisata bahari, alam maritim, dan resort di 7 Kabupaten/Kota Provinsi Kepulauan Riau.
-            </p>
-            <a href="#destinasi" data-scroll class="btn btn-primary btn-lg rounded-pill px-4">Mulai Eksplorasi</a>
-        </div>
-    </section>
+    <main>
+        <!-- HERO BERANDA -->
+        <section id="beranda" class="rk-hero">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <span class="rk-eyebrow d-inline-block mb-3">KEPULAUAN RIAU, INDONESIA</span>
+                        <h1 class="rk-hero-title fw-bold mb-3">
+                            Jelajahi Keindahan<br>Kepulauan Riau
+                        </h1>
+                        <p class="rk-hero-desc mb-4">
+                            Jelajahi pantai, pulau, dan resort yang menyimpan keindahan alam maritim Kepulauan Riau.
+                        </p>
+                        <a href="destinasi.html" class="btn rk-btn-primary rounded-pill px-4 py-2">
+                            Jelajahi Sekarang &rarr;
+                        </a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="rk-hero-media rounded-4 overflow-hidden">
+                            <img src="assets/img/hero-kepri.jpg" class="w-100 h-100 object-fit-cover" alt="Foto hero laut dan pulau Kepulauan Riau">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <!-- CARI & DAFTAR DESTINASI -->
-    <section id="destinasi" class="py-5">
-        <div class="container">
-
-            <!-- Kotak Filter Pencarian -->
-            <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 mb-5 bg-white">
-                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
+        <!-- DESTINASI PILIHAN -->
+        <section class="rk-home-section rk-home-destinasi">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
                     <div>
-                        <small class="text-uppercase fw-bold text-info d-block mb-1">CARI PERJALANANMU</small>
-                        <h2 class="fw-bold mb-0">Temukan destinasi</h2>
+                        <h2 class="rk-section-title fw-bold mb-2">Destinasi Pilihan</h2>
+                        <p class="rk-section-subtitle mb-0">Mulai perjalanan dari tempat-tempat yang menarik untuk dikenal.</p>
                     </div>
-                    <small class="text-muted mt-2 mt-md-0">Gunakan satu atau beberapa filter sekaligus.</small>
+                    <a href="destinasi.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Jelajahi Semua Destinasi &rarr;
+                    </a>
                 </div>
 
-                <form id="search-form" class="row g-3 align-items-end">
-                    <div class="col-12 col-lg-4">
-                        <label for="search-input" class="form-label fw-semibold small">Nama destinasi</label>
-                        <input type="text" id="search-input" class="form-control rounded-pill px-3" placeholder="Contoh: Pantai Tanjung Siambang">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/pantai-trikora.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Trikora">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Wisata Bahari &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pantai Trikora</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Garis pantai yang panjang, pasir cerah, dan suasana pesisir yang cocok untuk menikmati laut Bintan.
+                                </p>
+                                <a href="detail.html?id=pantai-trikora" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
                     </div>
 
-                    <div class="col-12 col-md-5 col-lg-3">
-                        <label for="filter-kategori" class="form-label fw-semibold small">Kategori wisata</label>
-                        <select id="filter-kategori" class="form-select rounded-pill px-3">
-                            <option value="semua" selected>Semua kategori</option>
-                            <option value="bahari">Wisata Bahari</option>
-                            <option value="alam">Alam Maritim</option>
-                            <option value="resort">Resort</option>
-                        </select>
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/pulau-abang.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pulau Abang">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Wisata Bahari &middot; Batam</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pulau Abang</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Perairan jernih dan pengalaman wisata laut yang identik dengan kawasan pulau-pulau sekitar Batam.
+                                </p>
+                                <a href="detail.html?id=pulau-abang" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
                     </div>
 
-                    <div class="col-12 col-md-5 col-lg-3">
-                        <label for="filter-wilayah" class="form-label fw-semibold small">Wilayah</label>
-                        <select id="filter-wilayah" class="form-select rounded-pill px-3">
-                            <option value="semua" selected>Semua wilayah</option>
-                            <option value="Batam">Kota Batam</option>
-                            <option value="Tanjungpinang">Kota Tanjungpinang</option>
-                            <option value="Bintan">Kabupaten Bintan</option>
-                            <option value="Karimun">Kabupaten Karimun</option>
-                            <option value="Natuna">Kabupaten Natuna</option>
-                            <option value="Lingga">Kabupaten Lingga</option>
-                            <option value="Kepulauan Anambas">Kabupaten Kepulauan Anambas</option>
-                        </select>
-                    </div>
-
-                    <div class="col-12 col-md-2 col-lg-2 d-grid">
-                        <button type="button" id="reset-filters" class="btn btn-outline-secondary rounded-pill fw-semibold">
-                            Reset
-                        </button>
-                    </div>
-                </form>
-            </div>
-
-            <!-- Baris Info Jumlah Hasil -->
-            <div class="d-flex justify-content-between align-items-center mb-4">
-                <p id="result-count" class="fw-bold mb-0">3 destinasi ditemukan</p>
-                <small class="text-muted">Data wisata Kepulauan Riau</small>
-            </div>
-
-            <!-- Grid Kartu Destinasi -->
-            <div id="destination-grid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-
-                <!-- Kartu 1 -->
-                <div class="col">
-                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
-                        <div class="position-relative bg-secondary" style="height: 210px;">
-                            <img src="assets/img/pulau-abang.jpg" class="w-100 h-100 object-fit-cover" alt="Pulau Abang">
-                            <span class="badge bg-dark bg-opacity-75 rounded-pill position-absolute bottom-0 start-0 m-3 px-3 py-2">
-                                Wisata Bahari
-                            </span>
-                        </div>
-                        <div class="card-body p-4 d-flex flex-column">
-                            <small class="text-muted fw-semibold mb-1">Batam &bull; Kepri</small>
-                            <h5 class="card-title fw-bold mb-2">Pulau Abang</h5>
-                            <p class="card-text text-muted small flex-grow-1">
-                                Perairan jernih dan pengalaman wisata laut dengan ekosistem terumbu karang di selatan Batam.
-                            </p>
-                            <a href="detail.html?id=pulau-abang" class="text-decoration-none fw-semibold small mt-2">
-                                Lihat detail &#8599;
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kartu 2 -->
-                <div class="col">
-                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
-                        <div class="position-relative bg-secondary" style="height: 210px;">
-                            <img src="assets/img/tanjung-siambang.jpg" class="w-100 h-100 object-fit-cover" alt="Pantai Tanjung Siambang">
-                            <span class="badge bg-dark bg-opacity-75 rounded-pill position-absolute bottom-0 start-0 m-3 px-3 py-2">
-                                Wisata Bahari
-                            </span>
-                        </div>
-                        <div class="card-body p-4 d-flex flex-column">
-                            <small class="text-muted fw-semibold mb-1">Tanjungpinang &bull; Kepri</small>
-                            <h5 class="card-title fw-bold mb-2">Pantai Tanjung Siambang</h5>
-                            <p class="card-text text-muted small flex-grow-1">
-                                Pantai berpasir putih landai di Pulau Dompak dengan deretan pondok kayu di atas laut dangkal.
-                            </p>
-                            <a href="detail.html?id=tanjung-siambang" class="text-decoration-none fw-semibold small mt-2">
-                                Lihat detail &#8599;
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kartu 3 -->
-                <div class="col">
-                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
-                        <div class="position-relative bg-secondary" style="height: 210px;">
-                            <img src="assets/img/telaga-biru.jpg" class="w-100 h-100 object-fit-cover" alt="Gurun Pasir Busung & Telaga Biru">
-                            <span class="badge bg-dark bg-opacity-75 rounded-pill position-absolute bottom-0 start-0 m-3 px-3 py-2">
-                                Alam Maritim
-                            </span>
-                        </div>
-                        <div class="card-body p-4 d-flex flex-column">
-                            <small class="text-muted fw-semibold mb-1">Bintan &bull; Kepri</small>
-                            <h5 class="card-title fw-bold mb-2">Gurun Pasir &amp; Telaga Biru</h5>
-                            <p class="card-text text-muted small flex-grow-1">
-                                Perpaduan eksotis gundukan pasir putih kecokelatan dengan cekungan danau berair biru kehijauan.
-                            </p>
-                            <a href="detail.html?id=telaga-biru" class="text-decoration-none fw-semibold small mt-2">
-                                Lihat detail &#8599;
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Wadah Pesan Kosong -->
-            <div id="empty-state" class="text-center py-5 bg-white rounded-4 shadow-sm mt-4" hidden>
-                <p id="empty-message" class="text-muted mb-3">Destinasi tidak ditemukan.</p>
-                <button type="button" id="reset-filters-empty" class="btn btn-outline-secondary rounded-pill px-4">Reset Filter</button>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- GALERI -->
-    <section id="galeri" class="py-5 bg-white border-top border-bottom">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-4">Galeri Foto Wisata</h2>
-            <div id="gallery-grid" class="row row-cols-2 row-cols-md-4 g-3">
-                <div class="col">
-                    <div class="bg-secondary rounded-3 overflow-hidden" style="height: 180px;">
-                        <img src="assets/img/pulau-abang.jpg" class="w-100 h-100 object-fit-cover" alt="Galeri 1">
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="bg-secondary rounded-3 overflow-hidden" style="height: 180px;">
-                        <img src="assets/img/tanjung-siambang.jpg" class="w-100 h-100 object-fit-cover" alt="Galeri 2">
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="bg-secondary rounded-3 overflow-hidden" style="height: 180px;">
-                        <img src="assets/img/telaga-biru.jpg" class="w-100 h-100 object-fit-cover" alt="Galeri 3">
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="bg-secondary rounded-3 overflow-hidden" style="height: 180px;">
-                        <img src="assets/img/alif-stone.jpg" class="w-100 h-100 object-fit-cover" alt="Galeri 4">
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/padang-melang.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Padang Melang">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Alam Maritim &middot; Kepulauan Anambas</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pantai Padang Melang</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Bentang pantai yang panjang dengan suasana pesisir yang tenang di Pulau Jemaja.
+                                </p>
+                                <a href="detail.html?id=padang-melang" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- TENTANG KAMI -->
-    <section id="tentang" class="py-5">
-        <div class="container">
-            <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
-                <h3 class="fw-bold mb-2">Tentang Rona Kepri</h3>
-                <p class="text-muted mb-0">
-                    Platform informasi pariwisata maritim yang merangkum destinasi wisata bahari, wisata alam, dan resort di seluruh Provinsi Kepulauan Riau.
-                </p>
+        <!-- DUA CARA MENIKMATI PESISIR -->
+        <section class="rk-home-section rk-home-pillars">
+            <div class="container">
+                <div class="mb-4">
+                    <span class="rk-eyebrow d-inline-block mb-2">DUA CARA MENIKMATI PESISIR</span>
+                    <h2 class="rk-section-title fw-bold mb-0">Wisata bahari dan alam maritim</h2>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="rk-pillar-card h-100 p-4 rounded-4">
+                            <span class="rk-pillar-number d-inline-block mb-2">01</span>
+                            <h3 class="h5 fw-bold mb-2">Wisata Bahari</h3>
+                            <p class="text-muted mb-0">Pantai, pulau, dan pengalaman menjelajahi perairan.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="rk-pillar-card h-100 p-4 rounded-4">
+                            <span class="rk-pillar-number d-inline-block mb-2">02</span>
+                            <h3 class="h5 fw-bold mb-2">Alam Maritim</h3>
+                            <p class="text-muted mb-0">Lanskap pesisir dan bentang alam kepulauan.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- LIGHTBOX MODAL GALERI (untuk JS Fajri) -->
-    <div id="lightbox" role="dialog" aria-modal="true" hidden>
-        <button type="button" id="lb-close" class="btn btn-light btn-sm">Tutup</button>
-        <button type="button" id="lb-prev" class="btn btn-light btn-sm">&lt;</button>
-        <img id="lb-image" src="" alt="">
-        <button type="button" id="lb-next" class="btn btn-light btn-sm">&gt;</button>
-        <p id="lb-caption" class="text-white mt-2 mb-0"></p>
-        <span id="lb-counter" class="text-white-50 small"></span>
-    </div>
+        <!-- PILIHAN RESORT -->
+        <section class="rk-home-section rk-home-resort">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                    <div>
+                        <h2 class="rk-section-title fw-bold mb-2">Pilihan Resort</h2>
+                        <p class="rk-section-subtitle mb-0">Kenali beberapa pilihan akomodasi di kawasan wisata Kepri.</p>
+                    </div>
+                    <a href="resort.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Jelajahi Resort &rarr;
+                    </a>
+                </div>
 
-    <!-- TOMBOL KEMBALI KE ATAS (untuk JS Fajri) -->
-    <button type="button" id="back-to-top" class="btn btn-dark btn-sm rounded-pill position-fixed bottom-0 end-0 m-3" hidden>Ke Atas</button>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Nirwana Resort Hotel">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Nirwana Resort Hotel</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Akomodasi tepi pantai di kawasan wisata Lagoi.
+                                </p>
+                                <a href="detail-resort.html?id=nirwana-resort-hotel" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/the-residence-bintan.jpg" class="w-100 h-100 object-fit-cover" alt="Foto The Residence Bintan">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">The Residence Bintan</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Resort dengan suasana tropis untuk pengalaman menginap di Bintan.
+                                </p>
+                                <a href="detail-resort.html?id=the-residence-bintan" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/montigo-nongsa.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Montigo Resorts Nongsa">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Batam</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Montigo Resorts Nongsa</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Resort di kawasan Nongsa dengan suasana pesisir Batam.
+                                </p>
+                                <a href="detail-resort.html?id=montigo-nongsa" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKILAS KEPRI / GALERI WISATA -->
+        <section class="rk-home-section rk-home-galeri">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                    <div>
+                        <span class="rk-eyebrow d-inline-block mb-2">SEKILAS KEPRI</span>
+                        <h2 class="rk-section-title fw-bold mb-2">Galeri Wisata</h2>
+                        <p class="rk-section-subtitle mb-0">Lihat potongan keindahan alam maritim yang kami rangkum dalam galeri.</p>
+                    </div>
+                    <a href="galeri.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Lihat Galeri &rarr;
+                    </a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/pantai-trikora.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Trikora">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Pantai Trikora</h3>
+                                <small class="text-muted">Wisata Bahari &middot; Bintan</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/pulau-senua.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pulau Senua">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Pulau Senua</h3>
+                                <small class="text-muted">Alam Maritim &middot; Natuna</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Nirwana Resort Hotel">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Nirwana Resort Hotel</h3>
+                                <small class="text-muted">Resort &middot; Bintan</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TENTANG RONAKEPRI -->
+        <section class="rk-home-section rk-home-about">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <h2 class="rk-section-title fw-bold mb-3">Tentang RonaKepri</h2>
+                        <p class="text-muted mb-4">
+                            RonaKepri merangkum informasi destinasi bahari, alam maritim, dan resort agar kamu lebih mudah menemukan inspirasi perjalanan di negeri kepulauan.
+                        </p>
+                        <a href="tentang.html" class="btn rk-btn-outline rounded-pill px-4 py-2">
+                            Kenali RonaKepri &rarr;
+                        </a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="rk-about-media rounded-4 overflow-hidden">
+                            <img src="assets/img/pengantar-kepri.jpg" class="w-100 h-100 object-fit-cover" alt="Foto pengantar pesisir Kepulauan Riau">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button type="button" id="back-to-top" class="btn btn-sm rounded-pill position-fixed bottom-0 end-0 m-3 rk-btn-top" hidden>Ke Atas</button>
 
     <!-- FOOTER -->
-    <footer class="bg-dark text-white text-center py-3">
+    <footer class="rk-footer py-5">
         <div class="container">
-            <small>&copy; <span id="year">2026</span> Kelompok 7 - Rona Kepri</small>
+            <div class="row align-items-center g-4 pb-4 border-bottom rk-footer-divider">
+                <div class="col-lg-6">
+                    <a class="d-inline-flex align-items-center gap-2 fw-bold text-decoration-none rk-footer-brand mb-2" href="index.html">
+                        <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                        <span>RonaKepri</span>
+                    </a>
+                    <p class="small mb-0 rk-footer-text">
+                        Jelajahi keindahan laut dan potensi wisata maritim Kepulauan Riau.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <ul class="nav justify-content-lg-end gap-3">
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="destinasi.html">Destinasi</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="resort.html">Resort</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="galeri.html">Galeri</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="tentang.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small rk-footer-meta">
+                <span>&copy; <span id="year">2026</span> RonaKepri</span>
+                <span>Informasi wisata Kepulauan Riau</span>
+            </div>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS -->
     <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <!-- Script JS -->
+    <script src="tampilan.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RonaKepri - Jelajahi Keindahan Kepulauan Riau</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="site-header" class="navbar navbar-expand-lg sticky-top rk-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                <span>RonaKepri</span>
+            </a>
+            <button id="nav-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="nav-menu" class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resort.html">Resort</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+                </ul>
+                <a href="destinasi.html" class="btn rk-btn-nav rounded-pill px-4 mt-3 mt-lg-0">Jelajahi wisata</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO BERANDA -->
+        <section id="beranda" class="rk-hero">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <span class="rk-eyebrow d-inline-block mb-3">KEPULAUAN RIAU, INDONESIA</span>
+                        <h1 class="rk-hero-title fw-bold mb-3">
+                            Jelajahi Keindahan<br>Kepulauan Riau
+                        </h1>
+                        <p class="rk-hero-desc mb-4">
+                            Jelajahi pantai, pulau, dan resort yang menyimpan keindahan alam maritim Kepulauan Riau.
+                        </p>
+                        <a href="destinasi.html" class="btn rk-btn-primary rounded-pill px-4 py-2">
+                            Jelajahi Sekarang &rarr;
+                        </a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="rk-hero-media rounded-4 overflow-hidden">
+                            <img src="assets/img/hero-kepri.jpg" class="w-100 h-100 object-fit-cover" alt="Foto hero laut dan pulau Kepulauan Riau">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESTINASI PILIHAN -->
+        <section class="rk-home-section rk-home-destinasi">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                    <div>
+                        <h2 class="rk-section-title fw-bold mb-2">Destinasi Pilihan</h2>
+                        <p class="rk-section-subtitle mb-0">Mulai perjalanan dari tempat-tempat yang menarik untuk dikenal.</p>
+                    </div>
+                    <a href="destinasi.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Jelajahi Semua Destinasi &rarr;
+                    </a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/pantai-trikora.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Trikora">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Wisata Bahari &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pantai Trikora</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Garis pantai yang panjang, pasir cerah, dan suasana pesisir yang cocok untuk menikmati laut Bintan.
+                                </p>
+                                <a href="detail.html?id=pantai-trikora" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/pulau-abang.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pulau Abang">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Wisata Bahari &middot; Batam</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pulau Abang</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Perairan jernih dan pengalaman wisata laut yang identik dengan kawasan pulau-pulau sekitar Batam.
+                                </p>
+                                <a href="detail.html?id=pulau-abang" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/padang-melang.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Padang Melang">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Alam Maritim &middot; Kepulauan Anambas</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Pantai Padang Melang</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Bentang pantai yang panjang dengan suasana pesisir yang tenang di Pulau Jemaja.
+                                </p>
+                                <a href="detail.html?id=padang-melang" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DUA CARA MENIKMATI PESISIR -->
+        <section class="rk-home-section rk-home-pillars">
+            <div class="container">
+                <div class="mb-4">
+                    <span class="rk-eyebrow d-inline-block mb-2">DUA CARA MENIKMATI PESISIR</span>
+                    <h2 class="rk-section-title fw-bold mb-0">Wisata bahari dan alam maritim</h2>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="rk-pillar-card h-100 p-4 rounded-4">
+                            <span class="rk-pillar-number d-inline-block mb-2">01</span>
+                            <h3 class="h5 fw-bold mb-2">Wisata Bahari</h3>
+                            <p class="text-muted mb-0">Pantai, pulau, dan pengalaman menjelajahi perairan.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="rk-pillar-card h-100 p-4 rounded-4">
+                            <span class="rk-pillar-number d-inline-block mb-2">02</span>
+                            <h3 class="h5 fw-bold mb-2">Alam Maritim</h3>
+                            <p class="text-muted mb-0">Lanskap pesisir dan bentang alam kepulauan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILIHAN RESORT -->
+        <section class="rk-home-section rk-home-resort">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                    <div>
+                        <h2 class="rk-section-title fw-bold mb-2">Pilihan Resort</h2>
+                        <p class="rk-section-subtitle mb-0">Kenali beberapa pilihan akomodasi di kawasan wisata Kepri.</p>
+                    </div>
+                    <a href="resort.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Jelajahi Resort &rarr;
+                    </a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Nirwana Resort Hotel">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Nirwana Resort Hotel</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Akomodasi tepi pantai di kawasan wisata Lagoi.
+                                </p>
+                                <a href="detail-resort.html?id=nirwana-resort-hotel" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/the-residence-bintan.jpg" class="w-100 h-100 object-fit-cover" alt="Foto The Residence Bintan">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Bintan</small>
+                                <h3 class="h5 card-title fw-bold mb-2">The Residence Bintan</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Resort dengan suasana tropis untuk pengalaman menginap di Bintan.
+                                </p>
+                                <a href="detail-resort.html?id=the-residence-bintan" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 rk-card rk-home-card">
+                            <div class="rk-card-media">
+                                <img src="assets/img/montigo-nongsa.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Montigo Resorts Nongsa">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <small class="rk-card-meta mb-1">Resort &middot; Batam</small>
+                                <h3 class="h5 card-title fw-bold mb-2">Montigo Resorts Nongsa</h3>
+                                <p class="card-text text-muted small flex-grow-1">
+                                    Resort di kawasan Nongsa dengan suasana pesisir Batam.
+                                </p>
+                                <a href="detail-resort.html?id=montigo-nongsa" class="rk-card-link fw-semibold small text-decoration-none mt-2">
+                                    Lihat Detail &rarr;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKILAS KEPRI / GALERI WISATA -->
+        <section class="rk-home-section rk-home-galeri">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                    <div>
+                        <span class="rk-eyebrow d-inline-block mb-2">SEKILAS KEPRI</span>
+                        <h2 class="rk-section-title fw-bold mb-2">Galeri Wisata</h2>
+                        <p class="rk-section-subtitle mb-0">Lihat potongan keindahan alam maritim yang kami rangkum dalam galeri.</p>
+                    </div>
+                    <a href="galeri.html" class="rk-inline-link fw-semibold text-decoration-none">
+                        Lihat Galeri &rarr;
+                    </a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/pantai-trikora.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pantai Trikora">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Pantai Trikora</h3>
+                                <small class="text-muted">Wisata Bahari &middot; Bintan</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/pulau-senua.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Pulau Senua">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Pulau Senua</h3>
+                                <small class="text-muted">Alam Maritim &middot; Natuna</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col">
+                        <figure class="rk-home-gallery-card mb-0">
+                            <div class="rk-gallery-media rounded-4 overflow-hidden">
+                                <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Nirwana Resort Hotel">
+                            </div>
+                            <figcaption class="mt-3">
+                                <h3 class="h6 fw-bold mb-1">Nirwana Resort Hotel</h3>
+                                <small class="text-muted">Resort &middot; Bintan</small>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TENTANG RONAKEPRI -->
+        <section class="rk-home-section rk-home-about">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <h2 class="rk-section-title fw-bold mb-3">Tentang RonaKepri</h2>
+                        <p class="text-muted mb-4">
+                            RonaKepri merangkum informasi destinasi bahari, alam maritim, dan resort agar kamu lebih mudah menemukan inspirasi perjalanan di negeri kepulauan.
+                        </p>
+                        <a href="tentang.html" class="btn rk-btn-outline rounded-pill px-4 py-2">
+                            Kenali RonaKepri &rarr;
+                        </a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="rk-about-media rounded-4 overflow-hidden">
+                            <img src="assets/img/pengantar-kepri.jpg" class="w-100 h-100 object-fit-cover" alt="Foto pengantar pesisir Kepulauan Riau">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button type="button" id="back-to-top" class="btn btn-sm rounded-pill position-fixed bottom-0 end-0 m-3 rk-btn-top" hidden>Ke Atas</button>
+
+    <!-- FOOTER -->
+    <footer class="rk-footer py-5">
+        <div class="container">
+            <div class="row align-items-center g-4 pb-4 border-bottom rk-footer-divider">
+                <div class="col-lg-6">
+                    <a class="d-inline-flex align-items-center gap-2 fw-bold text-decoration-none rk-footer-brand mb-2" href="index.html">
+                        <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                        <span>RonaKepri</span>
+                    </a>
+                    <p class="small mb-0 rk-footer-text">
+                        Jelajahi keindahan laut dan potensi wisata maritim Kepulauan Riau.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <ul class="nav justify-content-lg-end gap-3">
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="destinasi.html">Destinasi</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="resort.html">Resort</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="galeri.html">Galeri</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="tentang.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small rk-footer-meta">
+                <span>&copy; <span id="year">2026</span> RonaKepri</span>
+                <span>Informasi wisata Kepulauan Riau</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
     <script src="tampilan.js"></script>
 </body>
 </html>
