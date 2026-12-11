@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resort - RonaKepri</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="site-header" class="navbar navbar-expand-lg sticky-top rk-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                <span>RonaKepri</span>
+            </a>
+            <button id="nav-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="nav-menu" class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="resort.html">Resort</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+                </ul>
+                <a href="destinasi.html" class="btn rk-btn-nav rounded-pill px-4 mt-3 mt-lg-0">Jelajahi wisata</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5 rk-page-resort">
+        <div class="container">
+            <nav aria-label="breadcrumb" class="mb-3">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Resort</li>
+                </ol>
+            </nav>
+
+            <div class="mb-4">
+                <span class="rk-eyebrow d-inline-block mb-2">PILIHAN AKOMODASI</span>
+                <h1 class="fw-bold mb-2">Resort</h1>
+                <p class="text-muted mb-0">
+                    Kenali pilihan akomodasi dan resort di beberapa kawasan wisata Kepulauan Riau.
+                </p>
+            </div>
+
+            <!-- FILTER RESORT -->
+            <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 rk-filter-box">
+                <div class="mb-3">
+                    <h2 class="h5 fw-bold mb-1">Temukan resort</h2>
+                    <small class="text-muted">Cari nama atau pilih wilayah.</small>
+                </div>
+
+                <form id="resort-search-form" class="row g-3 align-items-end">
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <label for="resort-search-input" class="form-label small fw-semibold">Nama resort</label>
+                        <input type="text" id="resort-search-input" class="form-control" placeholder="Cari nama resort...">
+                    </div>
+
+                    <div class="col-12 col-md-4 col-lg-4">
+                        <label for="resort-filter-wilayah" class="form-label small fw-semibold">Wilayah</label>
+                        <select id="resort-filter-wilayah" class="form-select">
+                            <option value="semua" selected>Semua wilayah</option>
+                            <option value="Bintan">Bintan</option>
+                            <option value="Batam">Batam</option>
+                            <option value="Tanjungpinang">Tanjungpinang</option>
+                            <option value="Karimun">Karimun</option>
+                            <option value="Natuna">Natuna</option>
+                            <option value="Lingga">Lingga</option>
+                            <option value="Anambas">Anambas</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-2 col-lg-3 d-grid">
+                        <button type="button" id="resort-reset-filters" class="btn btn-outline-secondary">Reset Filter</button>
+                    </div>
+                </form>
+            </div>
+
+            <p id="resort-result-count" class="fw-bold mb-4">3 resort ditemukan</p>
+
+            <!-- GRID KARTU RESORT -->
+            <div id="resort-grid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <article class="card h-100 rk-card">
+                        <div class="rk-card-media">
+                            <img src="assets/img/nirwana-resort.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Nirwana Resort Hotel">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <small class="text-muted mb-1">Resort &middot; Bintan</small>
+                            <h3 class="h5 card-title fw-bold mb-2">Nirwana Resort Hotel</h3>
+                            <p class="card-text text-muted small flex-grow-1">Akomodasi tepi pantai di kawasan wisata Lagoi.</p>
+                            <a href="detail-resort.html?id=nirwana-resort-hotel" class="rk-card-link fw-semibold small text-decoration-none mt-2">Lihat Detail &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 rk-card">
+                        <div class="rk-card-media">
+                            <img src="assets/img/the-residence-bintan.jpg" class="w-100 h-100 object-fit-cover" alt="Foto The Residence Bintan">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <small class="text-muted mb-1">Resort &middot; Bintan</small>
+                            <h3 class="h5 card-title fw-bold mb-2">The Residence Bintan</h3>
+                            <p class="card-text text-muted small flex-grow-1">Resort dengan suasana tropis untuk pengalaman menginap di Bintan.</p>
+                            <a href="detail-resort.html?id=the-residence-bintan" class="rk-card-link fw-semibold small text-decoration-none mt-2">Lihat Detail &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 rk-card">
+                        <div class="rk-card-media">
+                            <img src="assets/img/montigo-nongsa.jpg" class="w-100 h-100 object-fit-cover" alt="Foto Montigo Resorts Nongsa">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <small class="text-muted mb-1">Resort &middot; Batam</small>
+                            <h3 class="h5 card-title fw-bold mb-2">Montigo Resorts Nongsa</h3>
+                            <p class="card-text text-muted small flex-grow-1">Resort di kawasan Nongsa dengan suasana pesisir Batam.</p>
+                            <a href="detail-resort.html?id=montigo-nongsa" class="rk-card-link fw-semibold small text-decoration-none mt-2">Lihat Detail &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div id="resort-empty-state" class="text-center py-5 bg-white rounded-4 shadow-sm mt-4" hidden>
+                <h3 class="h5 fw-bold mb-2">Tidak ada resort ditemukan</h3>
+                <p class="text-muted small mb-3">Coba kata kunci lain atau atur ulang filter wilayah.</p>
+                <button type="button" id="resort-reset-empty" class="btn btn-outline-secondary rounded-pill px-4">Reset Filter</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="rk-footer py-5">
+        <div class="container">
+            <div class="row align-items-center g-4 pb-4 border-bottom rk-footer-divider">
+                <div class="col-lg-6">
+                    <a class="d-inline-flex align-items-center gap-2 fw-bold text-decoration-none rk-footer-brand mb-2" href="index.html">
+                        <img src="assets/img/LOGO.jpeg" alt="Logo RonaKepri" class="rk-logo">
+                        <span>RonaKepri</span>
+                    </a>
+                    <p class="small mb-0 rk-footer-text">Jelajahi keindahan laut dan potensi wisata maritim Kepulauan Riau.</p>
+                </div>
+                <div class="col-lg-6">
+                    <ul class="nav justify-content-lg-end gap-3">
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="destinasi.html">Destinasi</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="resort.html">Resort</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="galeri.html">Galeri</a></li>
+                        <li class="nav-item"><a class="nav-link px-0 rk-footer-link" href="tentang.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small rk-footer-meta">
+                <span>&copy; 2026 RonaKepri</span>
+                <span>Informasi wisata Kepulauan Riau</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="tampilan.js"></script>
+</body>
+</html>
